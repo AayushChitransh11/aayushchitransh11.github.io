@@ -1,0 +1,46 @@
+{
+  "_instructions": [
+    "EDIT THIS FILE: src/content/portfolio.txt in the project. This is a plain text file using JSON formatting.",
+    "Change text inside double quotes. Keep the commas, brackets, and field names intact. Use straight double quotes, not curly quotes.",
+    "About Me: each item in about is a separate paragraph. Add, edit, or delete paragraphs.",
+    "Research interests: add, edit, or delete quoted items in researchInterests.",
+    "Experience and education: duplicate or delete an entire object between braces. Edit title, organization, and dates. The optional url can be omitted or left empty.",
+    "Projects: duplicate or delete an entire object. Edit title, description, url, and linkLabel. Leave url empty for a project without a link.",
+    "Only the first six projects are displayed, in file order: two columns and up to three rows on desktop, one column on narrow phones.",
+    "Keep entries in the order you want them displayed. An empty array [] removes all entries from a section.",
+    "There must be a comma between entries, but no comma after the last entry. Escape a double quote inside text as backslash followed by a double quote.",
+    "Save the project file to update the preview. Publish again to update the public site. Editing this downloaded copy alone does not change the website; replace the project file with your edited copy.",
+    "No HTML is needed or supported in the text. The photo, contact form, colors, and social links stay unchanged."
+  ],
+  "about": [
+    "My research focuses on complex societal problems, with an emphasis on causal inference, time series analysis, firearm violence prevention, and quantitative policy evaluation."
+  ],
+  "researchInterests": [
+    "Causal Inference",
+    "Time Series Analysis",
+    "Data Science", 
+    "Machine Learning",
+    "Quantitative Policy Evaluation",
+    "Human-Computer Interactions",
+    "Interface Design",
+    "Software Development",
+    "Virtual and Augmented Reality"
+  ],
+  "experience": [
+    { "title": "Graduate Research Assistant, PID Lab", "organization": "NJIT", "dates": "Aug 2025 – Present", "url": "https://www.pidlab.org/" },
+    { "title": "Graduate Research Assistant, iXR Lab", "organization": "NJIT", "dates": "Sep 2024 – May 2025", "url": "https://www.margaritavinnikov.com/" },
+    { "title": "Graduate Research Assistant, AI for Social Good", "organization": "NJIT", "dates": "Oct 2023 – May 2025", "url": "https://ai4sg.njit.edu/" },
+    { "title": "IT Intern", "organization": "Axletree Solutions", "dates": "Jun 2024 – Aug 2024" },
+    { "title": "Software Engineer", "organization": "Accenture", "dates": "Jul 2021 – Jul 2023" }
+  ],
+  "education": [
+    { "title": "Ph.D. in Engineering Science", "organization": "New Jersey Institute of Technology", "dates": "2025 – Present" },
+    { "title": "M.S. in Computer Science", "organization": "New Jersey Institute of Technology", "dates": "2025" },
+    { "title": "MicroMasters in Statistics and Data Science", "organization": "Massachusetts Institute of Technology", "dates": "2025" },
+    { "title": "B.B.A. in Information Technology", "organization": "Symbiosis International University", "dates": "2021" }
+  ],
+  "projects": [
+    { "title": "Story-Time-AI", "description": "Generates personalized children's stories with GPT, NLP and visuals.", "url": "https://github.com/AayushChitransh11/Story-Time-AI", "linkLabel": "View on GitHub →" },
+    { "title": "Pitch Please", "description": "Pitch Please is an AI-powered web application that helps users practice presentations, improve their delivery, and prepare for real-world Q&A sessions.", "url": "https://github.com/AayushChitransh11/Pitch-Please", "linkLabel": "View on GitHub →" }
+  ]
+}
